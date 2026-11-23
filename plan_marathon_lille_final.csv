@@ -174,3 +174,143 @@ Week,Date,Day,Type,Duration,Details,Targets,RPE,Distance_km
 25,2027-04-23,Friday,Repos,—,Repos complet,Recup,1,0
 25,2027-04-24,Saturday,EF,20 min,20' EF 5'25-5'45/km + 4x20'' foulees (shakeout),Fraicheur,3,3
 25,2027-04-25,Sunday,Course,38 min,"10 KM DES DEUX STADES (date a confirmer ; ~25/04). 2e tentative RP : objectif < 38'50 = 3'52/km, ou ameliorer le chrono de l'Urban Trail. Depart 3'55-3'56 les 2 premiers km, ne pas partir plus vite. Dossard/tenue prets la veille, gel 15' avant, sleep banking les 3 nuits avant.",RP 10 km (2e tentative),9,14
+26,2027-04-26,Monday,Repos,—,Repos complet,Recup,1,0
+26,2027-04-27,Tuesday,EF,30 min,30' EF 5'25-5'45/km,Recuperation apres les Deux Stades,3,5
+26,2027-04-28,Wednesday,Natation,30 min,"Natation 30' facile, crawl souple. Si piscines fermees : footing 25' tres facile a la place.",Technique + enchainements,3,0
+26,2027-04-29,Thursday,EF,35 min,35' EF 5'25-5'45/km,Recuperation,3,6
+26,2027-04-30,Friday,Velo,45 min,Velo route 45' tres facile (ou HT souple),Recup active,2,0
+26,2027-05-01,Saturday,Repos,—,Repos complet,Recup,1,0
+26,2027-05-02,Sunday,EF,45 min,45' EF 5'25-5'45/km,Reprise,3,8
+27,2027-05-03,Monday,Repos,—,Repos complet,Recup,1,0
+27,2027-05-04,Tuesday,EF,40 min,"40' EF 5'25-5'45/km + 5x15'' foulees (95 %) r=45'' + renfo AVEC charges 20' juste apres : mollets unipodal sur marche 3x12, squat ou presse 3x8, fente bulgare 3x8, ischios 3x10, gainage",Base,3,7
+27,2027-05-05,Wednesday,Natation,35 min,"Natation 35' : 300 m echauffement, 8x100 r=20'', 3x200 continu. Si piscines fermees : footing 25' tres facile a la place.",Technique + enchainements,3,0
+27,2027-05-06,Thursday,Quali,1h,15' EF + 6 x 1 km allure 10 km 3'55-3'58 (r=1'30 jog) + 10' EF,Vitesse pour le 5 km du triathlon,7,10
+27,2027-05-07,Friday,Repos,—,Repos complet,Recup,1,0
+27,2027-05-08,Saturday,Velo,1h45,"BRICK : velo route 1h30 dont 2 x 12' a allure de course (effort soutenu, cadence 85-90) puis 15' de course a la suite a 4'10-4'15/km (les jambes seront lourdes les 5 premieres minutes).",Enchainement velo-course,6,0
+27,2027-05-09,Sunday,SL,1h15,"SL 1h15 en EF 5'25-5'45/km, finir facile. Ne pas descendre sous 5'20/km.",Sortie longue facile,3,13
+28,2027-05-10,Monday,Repos,—,Repos complet,Recup,1,0
+28,2027-05-11,Tuesday,EF,45 min,"45' EF 5'25-5'45/km + 5x15'' foulees (95 %) r=45'' + renfo AVEC charges 20' juste apres : mollets unipodal sur marche 3x12, squat ou presse 3x8, fente bulgare 3x8, ischios 3x10, gainage",Base,3,8
+28,2027-05-12,Wednesday,Natation,35 min,"Natation 35' : 300 m echauffement, 750 m continus au chrono (ref 18'-19'), 200 retour calme. Si piscines fermees : footing 25' tres facile a la place.",Technique + enchainements,3,0
+28,2027-05-13,Thursday,Quali,1h,15' EF + 3 x 5' allure 10 km 3'55 (r=2' jog) + 10' EF,Vitesse pour le 5 km du triathlon,7,9
+28,2027-05-14,Friday,Repos,—,Repos complet,Recup,1,0
+28,2027-05-15,Saturday,Velo,2h05,BRICK : velo route 1h45 dont 3 x 10' a allure de course puis 20' de course a la suite a 4'10/km. Prendre 40-60 g glucides/h.,Enchainement velo-course,6,0
+28,2027-05-16,Sunday,SL,1h20,"SL 1h20 en EF 5'25-5'45/km, finir facile. Ne pas descendre sous 5'20/km.",Sortie longue facile,3,14
+29,2027-05-17,Monday,Repos,—,Repos complet,Recup,1,0
+29,2027-05-18,Tuesday,EF,40 min,"40' EF 5'25-5'45/km + 5x15'' foulees (95 %) r=45'' + renfo allege 15' apres (2 series par exo, charges moderees)",Base,3,7
+29,2027-05-19,Wednesday,Natation,35 min,Natation 35' avec transition : si possible eau libre en combinaison (750 m) puis 5' de jog a la sortie. Si piscines fermees : footing 25' tres facile a la place.,Technique + enchainements,3,0
+29,2027-05-20,Thursday,Quali,50 min,15' EF + 5 x 1'30 allure 5 km 3'45 (r=1'30 jog) + 10' EF,Rappel de vitesse,6,8
+29,2027-05-21,Friday,Repos,—,Repos complet,Recup,1,0
+29,2027-05-22,Saturday,Velo,1h30,"REPETITION GENERALE (J-7) : velo route 27,5 km a l'allure visee (~32-34 km/h) puis 5 km de course a 4'05-4'10/km. Materiel, nutrition, transitions comme le jour J.",Repetition generale triathlon,7,0
+29,2027-05-23,Sunday,SL,1h,"SL 1h en EF 5'25-5'45/km, finir facile. Ne pas descendre sous 5'20/km.",Reduction,3,11
+30,2027-05-24,Monday,Repos,—,Repos complet,Recup,1,0
+30,2027-05-25,Tuesday,EF,30 min,30' EF 5'25-5'45/km + 6x15'' foulees (95 %) r=45'',Affutage,3,5
+30,2027-05-26,Wednesday,Natation,20 min,"Natation 20' : 400 m en eau libre/combinaison si possible, sensations. Si piscines fermees : footing 25' tres facile a la place.",Fraicheur,3,0
+30,2027-05-27,Thursday,EF,25 min,25' EF 5'25-5'45/km + 4 foulees,Fraicheur,3,4
+30,2027-05-28,Friday,Velo,45 min,"Veille de course : velo 20' + footing 10' + 4 lignes droites, retrait du dossard, materiel prepare (combinaison, chaussures, ceinture).",Pilote automatique,3,0
+30,2027-05-29,Saturday,Course,1h40,"VALTRIMAN FORMAT 30 (sam. 29/05) : 750 m natation / 27,5 km velo / 5 km course. Objectif : finir bien. Repere : natation ~19' (ton allure en piscine 2'27/100 m), velo ~50' a 33 km/h, course 5 km a 4'05-4'15/km (~21'), transitions ~3' : environ 1h35-1h45 (estimation). Natation : partir a 90 %, ne pas se battre ; velo : ne pas griller les jambes, 60 g glucides/h ; course : 5 premieres minutes lourdes, puis au ressenti.",Triathlon S - finir bien,9,5
+30,2027-05-30,Sunday,Repos,—,"Repos complet. Sommeil, mobilite.",Recup,1,0
+31,2027-05-31,Monday,Repos,—,Repos complet,Recup,1,0
+31,2027-06-01,Tuesday,EF,30 min,30' EF 5'25-5'45/km,Recuperation apres triathlon,3,6
+31,2027-06-02,Wednesday,Natation,30 min,Natation 30' facile. Si piscines fermees : footing 25' tres facile a la place.,Recup active,3,0
+31,2027-06-03,Thursday,EF,40 min,40' EF 5'25-5'45/km,Recuperation,3,7
+31,2027-06-04,Friday,Velo,45 min,Velo 45' tres facile,Recup active,2,0
+31,2027-06-05,Saturday,Repos,—,Repos complet,Recup,1,0
+31,2027-06-06,Sunday,SL,1h,"SL 1h en EF 5'25-5'45/km, finir facile. Ne pas descendre sous 5'20/km.",Reprise du volume,3,10
+32,2027-06-07,Monday,EF,25 min,25' footing tres facile 5'30-5'50/km (remplace la natation tant que les piscines sont fermees),Volume facile (remplace la natation),2,4
+32,2027-06-08,Tuesday,EF,45 min,"45' EF 5'25-5'45/km + 5x15'' foulees (95 %) r=45'' + renfo AVEC charges 20' juste apres : mollets unipodal sur marche 3x12, squat ou presse 3x8, fente bulgare 3x8, ischios 3x10, gainage",Base,3,8
+32,2027-06-09,Wednesday,Repos,—,Repos complet,Recup,1,0
+32,2027-06-10,Thursday,Quali,1h,15' EF + 3 x 12' SV1 4'30-4'40/km (r=2' EF) + 10' EF,Seuil souple (SV1),6,10
+32,2027-06-11,Friday,Repos,—,Repos complet,Recup,1,0
+32,2027-06-12,Saturday,Repos,—,Repos complet,Recup,1,0
+32,2027-06-13,Sunday,SL,1h30,"SL 1h30 en EF 5'25-5'45/km, finir facile. Ne pas descendre sous 5'20/km. Premiere montee en duree Nutrition : 60-90 g glucides/h (gels + boisson), a tester.",Sortie longue facile,3,16
+33,2027-06-14,Monday,EF,25 min,25' footing tres facile 5'30-5'50/km (remplace la natation tant que les piscines sont fermees),Volume facile (remplace la natation),2,4
+33,2027-06-15,Tuesday,EF,45 min,"45' EF 5'25-5'45/km + 5x15'' foulees (95 %) r=45'' + renfo AVEC charges 20' juste apres : mollets unipodal sur marche 3x12, squat ou presse 3x8, fente bulgare 3x8, ischios 3x10, gainage",Base,3,8
+33,2027-06-16,Wednesday,Repos,—,Repos complet,Recup,1,0
+33,2027-06-17,Thursday,Quali,1h,"15' EF + 8 x 1'30 en cote (6-8 %, effort 10 km, r=descente trot) + 15' EF",Cotes - force specifique,7,9
+33,2027-06-18,Friday,Repos,—,Repos complet,Recup,1,0
+33,2027-06-19,Saturday,Repos,—,Repos complet,Recup,1,0
+33,2027-06-20,Sunday,SL,1h40,"SL 1h40 en EF 5'25-5'45/km, finir facile. Ne pas descendre sous 5'20/km. Nutrition : 60-90 g glucides/h (gels + boisson), a tester.",Sortie longue facile,3,18
+34,2027-06-21,Monday,EF,25 min,25' footing tres facile 5'30-5'50/km (remplace la natation tant que les piscines sont fermees),Volume facile (remplace la natation),2,4
+34,2027-06-22,Tuesday,EF,40 min,"40' EF 5'25-5'45/km + 5x15'' foulees (95 %) r=45'' + renfo AVEC charges 20' juste apres : mollets unipodal sur marche 3x12, squat ou presse 3x8, fente bulgare 3x8, ischios 3x10, gainage",Base,3,7
+34,2027-06-23,Wednesday,Repos,—,Repos complet,Recup,1,0
+34,2027-06-24,Thursday,Quali,1h05,15' EF + 2 x 15' SV1 4'30-4'40/km (r=3' jog) + 10' EF,Seuil souple (SV1),6,9
+34,2027-06-25,Friday,Repos,—,Repos complet,Recup,1,0
+34,2027-06-26,Saturday,EF,25 min,25' EF 5'25-5'45/km + renfo charges 20' (veille de SL),Base,3,3
+34,2027-06-27,Sunday,SL,1h50,"SL 1h50 en EF 5'25-5'45/km, finir facile. Ne pas descendre sous 5'20/km. Nutrition : 60-90 g glucides/h (gels + boisson), a tester.",Sortie longue facile,3,20
+35,2027-06-28,Monday,EF,25 min,25' footing tres facile 5'30-5'50/km (remplace la natation tant que les piscines sont fermees),Volume facile (remplace la natation),2,4
+35,2027-06-29,Tuesday,EF,40 min,"40' EF 5'25-5'45/km + renfo allege 15' apres (2 series par exo, charges moderees)",Semaine allegee,3,7
+35,2027-06-30,Wednesday,Repos,—,Repos complet,Recup,1,0
+35,2027-07-01,Thursday,Quali,50 min,EF 50' avec 6x15'' foulees,Semaine allegee,4,8
+35,2027-07-02,Friday,Repos,—,Repos complet,Recup,1,0
+35,2027-07-03,Saturday,Repos,—,Repos complet,Recup,1,0
+35,2027-07-04,Sunday,SL,1h30,"SL 1h30 en EF 5'25-5'45/km, finir facile. Ne pas descendre sous 5'20/km.",Semaine allegee,3,16
+36,2027-07-05,Monday,EF,25 min,25' footing tres facile 5'30-5'50/km (remplace la natation tant que les piscines sont fermees),Volume facile (remplace la natation),2,4
+36,2027-07-06,Tuesday,EF,45 min,"45' EF 5'25-5'45/km + 5x15'' foulees (95 %) r=45'' + renfo AVEC charges 20' juste apres : mollets unipodal sur marche 3x12, squat ou presse 3x8, fente bulgare 3x8, ischios 3x10, gainage",Base,3,8
+36,2027-07-07,Wednesday,Repos,—,Repos complet,Recup,1,0
+36,2027-07-08,Thursday,Quali,50 min,Footing progressif : 10' EF + 15' SV1 4'30-4'40 + 12' SV2 4'10-4'15 + 8' EF,Seuils + gestion d'effort,6,9
+36,2027-07-09,Friday,Repos,—,Repos complet,Recup,1,0
+36,2027-07-10,Saturday,EF,30 min,30' EF 5'25-5'45/km + renfo charges 20' (veille de SL),Base,3,4
+36,2027-07-11,Sunday,SL,2h,"SL 2h en EF 5'25-5'45/km, finir facile. Ne pas descendre sous 5'20/km. Nutrition : 60-90 g glucides/h (gels + boisson), a tester.",Sortie longue facile,3,22
+37,2027-07-12,Monday,EF,25 min,25' footing tres facile 5'30-5'50/km (remplace la natation tant que les piscines sont fermees),Volume facile (remplace la natation),2,4
+37,2027-07-13,Tuesday,EF,45 min,"45' EF 5'25-5'45/km + 5x15'' foulees (95 %) r=45'' + renfo AVEC charges 20' juste apres : mollets unipodal sur marche 3x12, squat ou presse 3x8, fente bulgare 3x8, ischios 3x10, gainage",Base,3,8
+37,2027-07-14,Wednesday,Repos,—,Repos complet,Recup,1,0
+37,2027-07-15,Thursday,Quali,1h15,15' EF + 3 x 15' SV1 4'30-4'40/km (r=3' jog) + 10' EF,Seuil souple (SV1),7,11
+37,2027-07-16,Friday,Repos,—,Repos complet,Recup,1,0
+37,2027-07-17,Saturday,EF,30 min,30' EF 5'25-5'45/km + renfo charges 20' (veille de SL),Base,3,4
+37,2027-07-18,Sunday,SL,2h10,"SL 2h10 en EF 5'25-5'45/km, finir facile. Ne pas descendre sous 5'20/km. Tester la nutrition de course (gels + boisson + solide) Nutrition : 60-90 g glucides/h (gels + boisson), a tester.",Sortie longue facile,3,24
+38,2027-07-19,Monday,EF,25 min,25' footing tres facile 5'30-5'50/km (remplace la natation tant que les piscines sont fermees),Volume facile (remplace la natation),2,4
+38,2027-07-20,Tuesday,EF,45 min,"45' EF 5'25-5'45/km + 5x15'' foulees (95 %) r=45'' + renfo AVEC charges 20' juste apres : mollets unipodal sur marche 3x12, squat ou presse 3x8, fente bulgare 3x8, ischios 3x10, gainage",Base,3,8
+38,2027-07-21,Wednesday,Repos,—,Repos complet,Recup,1,0
+38,2027-07-22,Thursday,Quali,1h10,"15' EF + 10 x 1'30 en cote (6-8 %, r=descente trot) + 15' EF",Cotes - force specifique,7,11
+38,2027-07-23,Friday,Repos,—,Repos complet,Recup,1,0
+38,2027-07-24,Saturday,EF,40 min,"40' EF 5'25-5'45/km : jambes lourdes, allure tres facile (week-end enchaine no 1)",Enchainement,3,6
+38,2027-07-25,Sunday,SL,2h25,"SL 2h25 en EF 5'25-5'45/km, finir facile. Ne pas descendre sous 5'20/km. Week-end enchaine no 1 : depart a 5h du matin avec frontale, comme le jour J Nutrition : 60-90 g glucides/h (gels + boisson), a tester.",Sortie longue facile,3,26
+39,2027-07-26,Monday,EF,25 min,25' footing tres facile 5'30-5'50/km (remplace la natation tant que les piscines sont fermees),Volume facile (remplace la natation),2,4
+39,2027-07-27,Tuesday,EF,45 min,"45' EF 5'25-5'45/km + 5x15'' foulees (95 %) r=45'' + renfo allege 15' apres (2 series par exo, charges moderees)",Semaine allegee,3,8
+39,2027-07-28,Wednesday,Repos,—,Repos complet,Recup,1,0
+39,2027-07-29,Thursday,Quali,55 min,EF 55' avec 6x15'' foulees,Semaine allegee,4,9
+39,2027-07-30,Friday,Repos,—,Repos complet,Recup,1,0
+39,2027-07-31,Saturday,EF,25 min,25' EF 5'25-5'45/km,Semaine allegee,3,3
+39,2027-08-01,Sunday,SL,1h40,"SL 1h40 en EF 5'25-5'45/km, finir facile. Ne pas descendre sous 5'20/km.",Semaine allegee,3,18
+40,2027-08-02,Monday,EF,25 min,25' footing tres facile 5'30-5'50/km (remplace la natation tant que les piscines sont fermees),Volume facile (remplace la natation),2,4
+40,2027-08-03,Tuesday,EF,45 min,"45' EF 5'25-5'45/km + 5x15'' foulees (95 %) r=45'' + renfo AVEC charges 20' juste apres : mollets unipodal sur marche 3x12, squat ou presse 3x8, fente bulgare 3x8, ischios 3x10, gainage",Base,3,8
+40,2027-08-04,Wednesday,Repos,—,Repos complet,Recup,1,0
+40,2027-08-05,Thursday,Quali,1h15,Footing progressif : 10' EF + 25' SV1 4'30-4'40 + 20' SV2 4'10-4'15 + 10' EF,Seuils + gestion d'effort,7,11
+40,2027-08-06,Friday,Repos,—,Repos complet,Recup,1,0
+40,2027-08-07,Saturday,EF,50 min,50' EF 5'25-5'45/km : jambes lourdes (week-end enchaine no 2),Enchainement,3,8
+40,2027-08-08,Sunday,SL,2h40,"SL 2h40 en EF 5'25-5'45/km, finir facile. Ne pas descendre sous 5'20/km. Simulation de ravitaillements toutes les 45' Nutrition : 60-90 g glucides/h (gels + boisson), a tester.",Sortie longue facile,3,29
+41,2027-08-09,Monday,EF,25 min,25' footing tres facile 5'30-5'50/km (remplace la natation tant que les piscines sont fermees),Volume facile (remplace la natation),2,4
+41,2027-08-10,Tuesday,EF,45 min,"45' EF 5'25-5'45/km + 5x15'' foulees (95 %) r=45'' + renfo AVEC charges 20' juste apres : mollets unipodal sur marche 3x12, squat ou presse 3x8, fente bulgare 3x8, ischios 3x10, gainage",Base,3,8
+41,2027-08-11,Wednesday,Repos,—,Repos complet,Recup,1,0
+41,2027-08-12,Thursday,Quali,1h05,15' EF + 2 x 15' SV1 4'30-4'40/km (r=3' jog) + 10' EF,Seuil souple (SV1),6,9
+41,2027-08-13,Friday,Repos,—,Repos complet,Recup,1,0
+41,2027-08-14,Saturday,EF,50 min,50' EF 5'25-5'45/km : jambes lourdes (week-end enchaine no 3),Enchainement,3,8
+41,2027-08-15,Sunday,SL,3h,"SL 3h en EF 5'25-5'45/km, finir facile. Ne pas descendre sous 5'20/km. REPETITION GENERALE (pic) : depart 5h, materiel et nutrition de course, allure constante 5'30/km, ne pas aller plus vite Nutrition : 60-90 g glucides/h (gels + boisson), a tester.",Sortie longue facile,3,32
+42,2027-08-16,Monday,EF,25 min,25' footing tres facile 5'30-5'50/km (remplace la natation tant que les piscines sont fermees),Volume facile (remplace la natation),2,4
+42,2027-08-17,Tuesday,EF,45 min,"45' EF 5'25-5'45/km + 5x15'' foulees (95 %) r=45'' + renfo allege 15' apres (2 series par exo, charges moderees)",Base,3,8
+42,2027-08-18,Wednesday,Repos,—,Repos complet,Recup,1,0
+42,2027-08-19,Thursday,Quali,1h10,15' EF + 8 x 1'30 en cote (r=descente trot) + 15' EF,Cotes - maintien,6,11
+42,2027-08-20,Friday,Repos,—,Repos complet,Recup,1,0
+42,2027-08-21,Saturday,EF,35 min,35' EF 5'25-5'45/km,Base,3,5
+42,2027-08-22,Sunday,SL,2h10,"SL 2h10 en EF 5'25-5'45/km, finir facile. Ne pas descendre sous 5'20/km.",Reduction,3,24
+43,2027-08-23,Monday,EF,25 min,25' footing tres facile 5'30-5'50/km (remplace la natation tant que les piscines sont fermees),Volume facile (remplace la natation),2,4
+43,2027-08-24,Tuesday,EF,40 min,"40' EF 5'25-5'45/km + 5x15'' foulees (95 %) r=45'' + renfo allege 15' apres (2 series par exo, charges moderees)",Affutage,3,7
+43,2027-08-25,Wednesday,Repos,—,Repos complet,Recup,1,0
+43,2027-08-26,Thursday,Quali,1h,15' EF + 3 x 8' SV1 4'30-4'40 (r=2') + 10' EF,Maintien du seuil,6,9
+43,2027-08-27,Friday,Repos,—,Repos complet,Recup,1,0
+43,2027-08-28,Saturday,Repos,—,Repos complet,Recup,1,0
+43,2027-08-29,Sunday,SL,1h45,"SL 1h45 en EF 5'25-5'45/km, finir facile. Ne pas descendre sous 5'20/km.",Affutage,3,20
+44,2027-08-30,Monday,EF,25 min,25' footing tres facile 5'30-5'50/km (remplace la natation tant que les piscines sont fermees),Volume facile (remplace la natation),2,3
+44,2027-08-31,Tuesday,EF,35 min,35' EF 5'25-5'45/km + 5x15'' foulees (95 %) r=45'',Affutage,3,6
+44,2027-09-01,Wednesday,Repos,—,Repos complet,Recup,1,0
+44,2027-09-02,Thursday,Quali,45 min,EF 40' + 6x15'' foulees + 3 x 3' a l'allure de course 5'25-5'30 (r=2' jog),Rappel d'allure de course,5,7
+44,2027-09-03,Friday,Repos,—,Repos complet,Recup,1,0
+44,2027-09-04,Saturday,Repos,—,Repos complet,Recup,1,0
+44,2027-09-05,Sunday,SL,1h15,"SL 1h15 en EF 5'25-5'45/km, finir facile. Ne pas descendre sous 5'20/km.",Affutage,3,14
+45,2027-09-06,Monday,EF,20 min,20' footing tres facile 5'30-5'50/km (remplace la natation tant que les piscines sont fermees) (semaine de course),Volume facile (remplace la natation),2,3
+45,2027-09-07,Tuesday,EF,30 min,30' EF 5'25-5'45/km + 6x15'' foulees,Affutage,3,5
+45,2027-09-08,Wednesday,Repos,—,Repos complet,Recup,1,0
+45,2027-09-09,Thursday,EF,25 min,25' EF 5'25-5'45/km + 4 foulees : rappel d'allure,Fraicheur,3,4
+45,2027-09-10,Friday,Repos,—,Repos complet,Recup,1,0
+45,2027-09-11,Saturday,EF,20 min,"20' EF 5'25-5'45/km : veille de course, retrait du dossard (si course du samedi), materiel et nutrition prets, sommeil",Fraicheur,3,3
+45,2027-09-12,Sunday,Course,5h40,"TRAIL DE LA COTE D'OPALE 62 km (dim. 12/09, depart 5h, ~63 km, 893 m D+). Objectif : TOP 20 (le 20e en 2026 : 5h46'19 = 5'28/km ; le 15e 5h39'53 ; le 10e 5h26'27). Cible 5h40 = ~5'22/km. Depart a 5'35-5'40 les 15 premiers km (nuit, frais, frontale), puis 5'25-5'30, pas plus vite que 5'20 avant le 45e km. Glucides 60-90 g/h des le 1er km, boire a chaque ravito, sel/sodium, rien de nouveau. Si ca tire : marche 10'' pour se relacher, petits objectifs de ravito en ravito. Sleep banking les 3 nuits avant (coucher 1h plus tot, sieste).",Top 20 - objectif principal de la saison,9,63
