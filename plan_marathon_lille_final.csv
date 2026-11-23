@@ -30,7 +30,7 @@ Week,Date,Day,Type,Duration,Details,Targets,RPE,Distance_km
 5,2026-11-30,Monday,EF,25 min,25' footing tres facile 5'30-5'50/km (remplace la natation tant que les piscines sont fermees),Volume facile (remplace la natation),2,4
 5,2026-12-01,Tuesday,EF,40 min,"40' EF 5'25-5'45/km + renfo AVEC charges 20' juste apres : mollets unipodal sur marche 3x12, squat ou presse 3x8, fente bulgare 3x8, ischios 3x10, gainage",Base aerobie,3,7
 5,2026-12-02,Wednesday,Repos,—,Repos complet,Recup,1,0
-5,2026-12-03,Thursday,EF,50 min,15' EF + 6x20'' cotes vives 3-4 % (r=descente trot) + 15' EF 5'25-5'45/km,Force + vitesse douce,5,8
+5,2026-12-03,Thursday,EF,50 min,15' EF + 6x20'' cotes vives 3-4 % (r=descente trot ; ou 6x20 vives sur plat) + 15' EF 5'25-5'45/km,Force + vitesse douce,5,8
 5,2026-12-04,Friday,HomeTrainer,50 min,"Zwift COURSE 45-50' : 10' echauffement progressif + course (partir prudent, 30-35' d'effort max) + 10' retour calme. A enregistrer sur Strava.",Cardio - remplace une qualite,7,0
 5,2026-12-05,Saturday,Repos,—,Repos complet,Recup,1,0
 5,2026-12-06,Sunday,SL,1h10,"SL 1h10 en EF 5'25-5'45/km, finir facile. Ne pas descendre sous 5'20/km.",Sortie longue facile,3,13
@@ -226,7 +226,7 @@ Week,Date,Day,Type,Duration,Details,Targets,RPE,Distance_km
 33,2027-06-14,Monday,EF,25 min,25' footing tres facile 5'30-5'50/km (remplace la natation tant que les piscines sont fermees),Volume facile (remplace la natation),2,4
 33,2027-06-15,Tuesday,EF,45 min,"45' EF 5'25-5'45/km + 5x15'' foulees (95 %) r=45'' + renfo AVEC charges 20' juste apres : mollets unipodal sur marche 3x12, squat ou presse 3x8, fente bulgare 3x8, ischios 3x10, gainage",Base,3,8
 33,2027-06-16,Wednesday,Repos,—,Repos complet,Recup,1,0
-33,2027-06-17,Thursday,Quali,1h,"15' EF + 8 x 1'30 en cote (6-8 %, effort 10 km, r=descente trot) + 15' EF",Cotes - force specifique,7,9
+33,2027-06-17,Thursday,Quali,1h,"15' EF + 8 x 1'30 en cote (6-8 %, effort 10 km, r=descente trot) (ou tapis incline 6-8 %, escaliers, rampe de parking, ou mont de Flandre le week-end ; a defaut sur plat a la meme intensite) + 15' EF",Cotes - force specifique,7,9
 33,2027-06-18,Friday,Repos,—,Repos complet,Recup,1,0
 33,2027-06-19,Saturday,Repos,—,Repos complet,Recup,1,0
 33,2027-06-20,Sunday,SL,1h40,"SL 1h40 en EF 5'25-5'45/km, finir facile. Ne pas descendre sous 5'20/km. Nutrition : 60-90 g glucides/h (gels + boisson), a tester.",Sortie longue facile,3,18
@@ -261,7 +261,7 @@ Week,Date,Day,Type,Duration,Details,Targets,RPE,Distance_km
 38,2027-07-19,Monday,EF,25 min,25' footing tres facile 5'30-5'50/km (remplace la natation tant que les piscines sont fermees),Volume facile (remplace la natation),2,4
 38,2027-07-20,Tuesday,EF,45 min,"45' EF 5'25-5'45/km + 5x15'' foulees (95 %) r=45'' + renfo AVEC charges 20' juste apres : mollets unipodal sur marche 3x12, squat ou presse 3x8, fente bulgare 3x8, ischios 3x10, gainage",Base,3,8
 38,2027-07-21,Wednesday,Repos,—,Repos complet,Recup,1,0
-38,2027-07-22,Thursday,Quali,1h10,"15' EF + 10 x 1'30 en cote (6-8 %, r=descente trot) + 15' EF",Cotes - force specifique,7,11
+38,2027-07-22,Thursday,Quali,1h10,"15' EF + 10 x 1'30 en cote (6-8 %, r=descente trot) (ou tapis incline 6-8 %, escaliers, rampe de parking, ou mont de Flandre le week-end ; a defaut sur plat a la meme intensite) + 15' EF",Cotes - force specifique,7,11
 38,2027-07-23,Friday,Repos,—,Repos complet,Recup,1,0
 38,2027-07-24,Saturday,EF,40 min,"40' EF 5'25-5'45/km : jambes lourdes, allure tres facile (week-end enchaine no 1)",Enchainement,3,6
 38,2027-07-25,Sunday,SL,2h25,"SL 2h25 en EF 5'25-5'45/km, finir facile. Ne pas descendre sous 5'20/km. Week-end enchaine no 1 : depart a 5h du matin avec frontale, comme le jour J Nutrition : 60-90 g glucides/h (gels + boisson), a tester.",Sortie longue facile,3,26
@@ -289,7 +289,7 @@ Week,Date,Day,Type,Duration,Details,Targets,RPE,Distance_km
 42,2027-08-16,Monday,EF,25 min,25' footing tres facile 5'30-5'50/km (remplace la natation tant que les piscines sont fermees),Volume facile (remplace la natation),2,4
 42,2027-08-17,Tuesday,EF,45 min,"45' EF 5'25-5'45/km + 5x15'' foulees (95 %) r=45'' + renfo allege 15' apres (2 series par exo, charges moderees)",Base,3,8
 42,2027-08-18,Wednesday,Repos,—,Repos complet,Recup,1,0
-42,2027-08-19,Thursday,Quali,1h10,15' EF + 8 x 1'30 en cote (r=descente trot) + 15' EF,Cotes - maintien,6,11
+42,2027-08-19,Thursday,Quali,1h10,"15' EF + 8 x 1'30 en cote (r=descente trot) (ou tapis incline 6-8 %, escaliers, rampe de parking, ou mont de Flandre le week-end ; a defaut sur plat a la meme intensite) + 15' EF",Cotes - maintien,6,11
 42,2027-08-20,Friday,Repos,—,Repos complet,Recup,1,0
 42,2027-08-21,Saturday,EF,35 min,35' EF 5'25-5'45/km,Base,3,5
 42,2027-08-22,Sunday,SL,2h10,"SL 2h10 en EF 5'25-5'45/km, finir facile. Ne pas descendre sous 5'20/km.",Reduction,3,24
