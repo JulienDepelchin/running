@@ -35,12 +35,12 @@ Week,Date,Day,Type,Duration,Details,Targets,RPE,Distance_km
 5,2026-12-05,Saturday,Renfo,20 min,"RENFO AVEC charges 20' : mollets unipodal sur marche 3x12, squat ou presse 3x8, fente bulgare 3x8, ischios 3x10, gainage. Charges moderees : s'arreter a 2 repetitions de l'echec (veille de SL, ne pas finir les jambes brulees).",Renfo - force et prevention,4,0
 5,2026-12-06,Sunday,HomeTrainer,60 min,"Zwift fond Z2 60' facile, cadence souple (a la place de la SL, deja courue samedi 5/12 : 12,5 km en 1h05).",Fond aerobie,3,0
 6,2026-12-07,Monday,Repos,—,Repos complet,Recup,1,0
-6,2026-12-08,Tuesday,EF,45 min,45' EF 5'10-5'25/km (FC 120-135),Semaine allegee,3,8
-6,2026-12-09,Wednesday,EF,40 min,"40' EF 5'10-5'25/km (FC 120-135) + 4x15'' a 3'35-3'45/km (~70 m, allure 3 km) r=45'' marche",Semaine allegee,3,7
+6,2026-12-08,Tuesday,EF,45 min,45' EF 5'10-5'25/km (FC 120-135),Base aerobie (semaine de transition),3,8
+6,2026-12-09,Wednesday,EF,40 min,"40' EF 5'10-5'25/km (FC 120-135) + 4x15'' a 3'35-3'45/km (~70 m, allure 3 km) r=45'' marche",Base aerobie (semaine de transition),3,7
 6,2026-12-10,Thursday,Natation,1h,"Club jeudi soir (1h, selon programme du club). Si piscine fermee ou seance manquee : rien a rattraper, pas de footing de remplacement.",Technique + endurance,5,0
 6,2026-12-11,Friday,HomeTrainer,60 min,"HT 60' souple Zwift, Z1-Z2",Recup active,2,0
 6,2026-12-12,Saturday,Renfo,15 min,"RENFO allege 15' (2 series par exo, charges moderees). Charges moderees : s'arreter a 2 repetitions de l'echec (veille de SL, ne pas finir les jambes brulees).",Renfo - force et prevention,4,0
-6,2026-12-13,Sunday,SL,1h10,"SL 1h10 en EF 5'10-5'25/km (FC 120-135), finir facile. Ne pas descendre sous 5'10/km.",Semaine allegee,3,13
+6,2026-12-13,Sunday,SL,1h10,"SL 1h10 en EF 5'10-5'25/km (FC 120-135), finir facile. Ne pas descendre sous 5'10/km.",Base aerobie (semaine de transition),3,13
 7,2026-12-14,Monday,Repos,—,Repos complet,Recup,1,0
 7,2026-12-15,Tuesday,EF,45 min,45' EF 5'10-5'25/km (FC 120-135),Base aerobie,3,8
 7,2026-12-16,Wednesday,Quali,1h,"AVANT (10') : ponts fessiers unipodaux 2x10 par jambe, abductions elastique 2x15, mobilite des hanches. 15' EF + 3x8' SV1 4'30-4'40/km (r=2' EF) + 10' EF Jambes lourdes : enleve 1 repetition (ne rajoute jamais, n'accelere pas).",Seuil souple (seuil 1) - premiere qualite,6,10
