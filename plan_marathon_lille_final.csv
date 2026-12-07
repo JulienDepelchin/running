@@ -270,15 +270,15 @@ Week,Date,Day,Type,Duration,Details,Targets,RPE,Distance_km
 39,2027-07-28,Wednesday,Repos,—,Repos complet,Recup,1,0
 39,2027-07-29,Thursday,Quali,55 min,"AVANT (10') : ponts fessiers unipodaux 2x10 par jambe, abductions elastique 2x15, mobilite des hanches. EF 55' avec 6x15'' a 3'35-3'45/km (~70 m, allure 3 km, r=45'' marche) Jambes lourdes : enleve 1 repetition (ne rajoute jamais, n'accelere pas).",Semaine allegee,4,9
 39,2027-07-30,Friday,Repos,—,Repos complet,Recup,1,0
-39,2027-07-31,Saturday,EF,25 min,25' EF 5'10-5'25/km (FC 120-135),Semaine allegee,3,3
-39,2027-08-01,Sunday,SL,1h40,"SL 1h40 en EF 5'10-5'25/km (FC 120-135), finir facile. Ne pas descendre sous 5'10/km.",Semaine allegee,3,18
+39,2027-07-31,Saturday,EF,40 min,"40' EF 5'10-5'25/km (FC 120-135), allure tres facile (veille de SL).",Semaine allegee,3,6
+39,2027-08-01,Sunday,SL,2h,"SL 2h en EF 5'10-5'25/km (FC 120-135), finir facile. Ne pas descendre sous 5'10/km.",Semaine allegee,3,22
 40,2027-08-02,Monday,EF,25 min,25' footing tres facile 5'30-5'50/km (remplace la natation tant que les piscines sont fermees),Volume facile (remplace la natation),2,4
 40,2027-08-03,Tuesday,EF,45 min,"45' EF 5'10-5'25/km (FC 120-135) + 5x15'' foulees a 3'35-3'45/km (~70 m, allure 3 km) r=45'' marche",Base,3,8
 40,2027-08-04,Wednesday,Repos,—,Repos complet,Recup,1,0
 40,2027-08-05,Thursday,Quali,1h15,"AVANT (10') : ponts fessiers unipodaux 2x10 par jambe, abductions elastique 2x15, mobilite des hanches. Footing progressif : 10' EF + 25' SV1 4'30-4'40 + 20' SV2 4'10-4'15 + 10' EF Jambes lourdes : enleve 1 repetition (ne rajoute jamais, n'accelere pas).",Seuils + gestion d'effort,7,11
 40,2027-08-06,Friday,Repos,—,Repos complet,Recup,1,0
 40,2027-08-07,Saturday,EF,40 min,"40' EF 5'10-5'25/km (FC 120-135), allure tres facile (veille de SL).",Base,3,6
-40,2027-08-08,Sunday,SL,2h30,"SL 2h30 en EF 5'10-5'25/km (FC 120-135), finir facile. Ne pas descendre sous 5'10/km. Simulation de ravitaillements toutes les 45' Nutrition : 60-90 g glucides/h (gels + boisson), a tester.",Sortie longue facile,3,28
+40,2027-08-08,Sunday,SL,2h20,"SL 2h20 en EF 5'10-5'25/km (FC 120-135), finir facile. Ne pas descendre sous 5'10/km. Simulation de ravitaillements toutes les 45' Nutrition : 60-90 g glucides/h (gels + boisson), a tester.",Sortie longue facile,3,26
 41,2027-08-09,Monday,EF,25 min,25' footing tres facile 5'30-5'50/km (remplace la natation tant que les piscines sont fermees),Volume facile (remplace la natation),2,4
 41,2027-08-10,Tuesday,EF,35 min,"35' EF 5'10-5'25/km (FC 120-135) + 5x15'' foulees a 3'35-3'45/km (~70 m, allure 3 km) r=45'' marche",Base,3,6
 41,2027-08-11,Wednesday,Repos,—,Repos complet,Recup,1,0
