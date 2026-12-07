@@ -190,24 +190,24 @@ Week,Date,Day,Type,Duration,Details,Targets,RPE,Distance_km
 27,2027-05-09,Sunday,SL,1h15,"SL 1h15 en EF 5'10-5'25/km (FC 120-135), finir facile. Ne pas descendre sous 5'10/km.",Sortie longue facile,3,13
 28,2027-05-10,Monday,Repos,—,Repos complet,Recup,1,0
 28,2027-05-11,Tuesday,EF,45 min,"45' EF 5'10-5'25/km (FC 120-135) + 5x15'' foulees a 3'35-3'45/km (~70 m, allure 3 km) r=45'' marche",Base,3,8
-28,2027-05-12,Wednesday,Natation,35 min,"Natation 35' : 300 m echauffement, 750 m continus au chrono (ref 18'-19'), 200 retour calme. Si piscines fermees : footing 25' tres facile a la place.",Technique + enchainements,3,0
+28,2027-05-12,Wednesday,Natation,35 min,"Natation 35' : 300 m echauffement, 750 m continus a l'aise, sans objectif de temps, 200 retour calme. Si piscines fermees : footing 25' tres facile a la place.",Technique + enchainements,3,0
 28,2027-05-13,Thursday,Quali,1h,"AVANT (10') : ponts fessiers unipodaux 2x10 par jambe, abductions elastique 2x15, mobilite des hanches. 15' EF + 3 x 5' allure 10 km 3'55 (r=2' jog) + 10' EF Jambes lourdes : enleve 1 repetition (ne rajoute jamais, n'accelere pas).",Vitesse pour le 5 km du triathlon,7,9
 28,2027-05-14,Friday,Repos,—,Repos complet,Recup,1,0
-28,2027-05-15,Saturday,Velo,2h05,BRICK : velo route 1h45 dont 3 x 10' a allure de course puis 20' de course a la suite a 4'10/km. Prendre 40-60 g glucides/h.,Enchainement velo-course,6,0
+28,2027-05-15,Saturday,Velo,2h,BRICK : velo route 1h45 dont 3 x 10' a allure de course puis 15' de course a la suite en EF 5'10-5'25/km. Prendre 40-60 g glucides/h.,Enchainement velo-course,6,0
 28,2027-05-16,Sunday,SL,1h20,"SL 1h20 en EF 5'10-5'25/km (FC 120-135), finir facile. Ne pas descendre sous 5'10/km.",Sortie longue facile,3,14
 29,2027-05-17,Monday,Repos,—,Repos complet,Recup,1,0
 29,2027-05-18,Tuesday,EF,40 min,"40' EF 5'10-5'25/km (FC 120-135) + 5x15'' foulees a 3'35-3'45/km (~70 m, allure 3 km) r=45'' marche",Base,3,7
 29,2027-05-19,Wednesday,Natation,35 min,Natation 35' avec transition : si possible eau libre en combinaison (750 m) puis 5' de jog a la sortie. Si piscines fermees : footing 25' tres facile a la place.,Technique + enchainements,3,0
 29,2027-05-20,Thursday,Quali,50 min,"AVANT (10') : ponts fessiers unipodaux 2x10 par jambe, abductions elastique 2x15, mobilite des hanches. 15' EF + 5 x 1'30 allure 5 km 3'45 (r=1'30 jog) + 10' EF Jambes lourdes : enleve 1 repetition (ne rajoute jamais, n'accelere pas).",Rappel de vitesse,6,8
 29,2027-05-21,Friday,Repos,—,Repos complet,Recup,1,0
-29,2027-05-22,Saturday,Velo,1h30,"REPETITION GENERALE (J-7) : velo route 27,5 km a l'allure visee (~32-34 km/h) puis 5 km de course a 4'05-4'10/km. Materiel, nutrition, transitions comme le jour J.",Repetition generale triathlon,7,0
+29,2027-05-22,Saturday,Velo,1h30,"REPETITION GENERALE (J-7) : velo route 27,5 km a allure confortable puis 5 km de course facile en EF 5'10-5'25/km. Materiel, nutrition, transitions comme le jour J. Pas de chrono : on repete seulement les gestes.",Repetition generale triathlon,7,0
 29,2027-05-23,Sunday,SL,1h,"SL 1h en EF 5'10-5'25/km (FC 120-135), finir facile. Ne pas descendre sous 5'10/km.",Reduction,3,11
 30,2027-05-24,Monday,Repos,—,Repos complet,Recup,1,0
 30,2027-05-25,Tuesday,EF,30 min,"30' EF 5'10-5'25/km (FC 120-135) + 6x15'' foulees a 3'35-3'45/km (~70 m, allure 3 km) r=45'' marche",Affutage,3,5
 30,2027-05-26,Wednesday,Natation,20 min,"Natation 20' : 400 m en eau libre/combinaison si possible, sensations. Si piscines fermees : footing 25' tres facile a la place.",Fraicheur,3,0
 30,2027-05-27,Thursday,EF,25 min,25' EF 5'10-5'25/km (FC 120-135) + 4x15'' a 3'35-3'45/km (~70 m),Fraicheur,3,4
 30,2027-05-28,Friday,Velo,45 min,"Veille de course : velo 20' + footing 10' + 4 lignes droites, retrait du dossard, materiel prepare (combinaison, chaussures, ceinture).",Pilote automatique,3,0
-30,2027-05-29,Saturday,Course,1h40,"VALTRIMAN FORMAT 30 (sam. 29/05) : 750 m natation / 27,5 km velo / 5 km course. Objectif : finir bien. Repere : natation ~19' (ton allure en piscine 2'27/100 m), velo ~50' a 33 km/h, course 5 km a 4'05-4'15/km (~21'), transitions ~3' : environ 1h35-1h45 (estimation). Natation : partir a 90 %, ne pas se battre ; velo : ne pas griller les jambes, 60 g glucides/h ; course : 5 premieres minutes lourdes, puis au ressenti.",Triathlon S - finir bien,9,5
+30,2027-05-29,Saturday,Course,1h40,"VALTRIMAN FORMAT 30 (sam. 29/05) : 750 m natation / 27,5 km velo / 5 km course. Objectif : finir bien, se faire plaisir, aucune pression sur le chrono (les reperes ci-dessous sont indicatifs). Repere : natation ~19' (ton allure en piscine 2'27/100 m), velo ~50' a 33 km/h, course 5 km a 4'05-4'15/km (~21'), transitions ~3' : environ 1h35-1h45 (estimation). Natation : partir a 90 %, ne pas se battre ; velo : ne pas griller les jambes, 60 g glucides/h ; course : 5 premieres minutes lourdes, puis au ressenti.",Triathlon S - finir bien,9,5
 30,2027-05-30,Sunday,Repos,—,"Repos complet. Sommeil, mobilite.",Recup,1,0
 31,2027-05-31,Monday,Repos,—,Repos complet,Recup,1,0
 31,2027-06-01,Tuesday,EF,30 min,30' EF 5'10-5'25/km (FC 120-135),Recuperation apres triathlon,3,6
