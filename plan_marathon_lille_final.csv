@@ -223,7 +223,7 @@ Week,Date,Day,Type,Duration,Details,Targets,RPE,Distance_km
 32,2027-06-11,Friday,Repos,—,Repos complet,Recup,1,0
 32,2027-06-12,Saturday,Renfo,20 min,"RENFO avec charges 20' | Mollets unipodal sur marche 3x12 | Squat ou presse 3x8 | Fente bulgare 3x8 | Ischios 3x10 | Gainage | Charges moderees : arrete-toi a 2 repetitions de l'echec, ne finis pas les jambes brulees (veille de SL).",Renfo - force et prevention,4,0
 32,2027-06-13,Sunday,SL,1h30,"SL 1h30 en EF 5'10-5'25/km (FC 120-135), finir facile. Ne pas descendre sous 5'10/km. Premiere montee en duree Nutrition : 60-90 g glucides/h (gels + boisson), a tester.",Sortie longue facile,3,16
-33,2027-06-14,Monday,EF,25 min,25' footing tres facile 5'30-5'50/km (remplace la natation tant que les piscines sont fermees),Volume facile (remplace la natation),2,4
+33,2027-06-14,Monday,EF,35 min,35' footing tres facile 5'30-5'50/km (remplace la natation tant que les piscines sont fermees),Volume facile (remplace la natation),2,6
 33,2027-06-15,Tuesday,EF,55 min,"55' EF 5'10-5'25/km (FC 120-135) + 5x15'' foulees a 3'35-3'45/km (~70 m, allure 3 km) r=45'' marche",Base,3,10
 33,2027-06-16,Wednesday,Repos,—,Repos complet,Recup,1,0
 33,2027-06-17,Thursday,Quali,1h,"AVANT (10') : ponts fessiers unipodaux 2x10 par jambe, abductions elastique 2x15, mobilite des hanches. 15' EF + 5 x 4' a 4'10-4'15/km (allure 10 km-semi, sur plat, r=2' trot) + 15' EF Jambes lourdes : enleve 1 repetition (ne rajoute jamais, n'accelere pas).",Seuil - allure specifique,7,9
@@ -237,21 +237,21 @@ Week,Date,Day,Type,Duration,Details,Targets,RPE,Distance_km
 34,2027-06-25,Friday,Repos,—,Repos complet,Recup,1,0
 34,2027-06-26,Saturday,SL,1h,"SL 1h en EF 5'10-5'25/km (FC 120-135). WEEK-END ENCHAINE no 1 : volume, pas intensite ; finis frais pour refaire 1h50 demain. Nutrition : 60 g glucides/h (barres, pates de fruits, gels), a tester. Pas de renfo cette semaine : le bloc est la seance. Apres le bloc : lundi et mardi tres legers.",Enchainement (bloc no 1),3,11
 34,2027-06-27,Sunday,SL,1h50,"SL 1h50 en EF 5'10-5'25/km (FC 120-135), finir facile. Ne pas descendre sous 5'10/km. Nutrition : 60-90 g glucides/h (gels + boisson), a tester.",Sortie longue facile,3,20
-35,2027-06-28,Monday,EF,25 min,25' footing tres facile 5'30-5'50/km (remplace la natation tant que les piscines sont fermees),Volume facile (remplace la natation),2,4
+35,2027-06-28,Monday,EF,35 min,35' footing tres facile 5'30-5'50/km (remplace la natation tant que les piscines sont fermees),Volume facile (remplace la natation),2,6
 35,2027-06-29,Tuesday,EF,50 min,50' EF 5'10-5'25/km (FC 120-135),Semaine allegee,3,9
 35,2027-06-30,Wednesday,Repos,—,Repos complet,Recup,1,0
 35,2027-07-01,Thursday,Quali,50 min,"AVANT (10') : ponts fessiers unipodaux 2x10 par jambe, abductions elastique 2x15, mobilite des hanches. EF 50' avec 6x15'' a 3'35-3'45/km (~70 m, allure 3 km, r=45'' marche) Jambes lourdes : enleve 1 repetition (ne rajoute jamais, n'accelere pas).",Semaine allegee,4,8
 35,2027-07-02,Friday,Repos,—,Repos complet,Recup,1,0
 35,2027-07-03,Saturday,Renfo,15 min,"RENFO allege 15' | Memes exercices que la seance avec charges, 2 series chacun | Charges moderees : arrete-toi a 2 repetitions de l'echec, ne finis pas les jambes brulees (veille de SL).",Renfo - force et prevention,4,0
 35,2027-07-04,Sunday,SL,1h30,"SL 1h30 en EF 5'10-5'25/km (FC 120-135), finir facile. Ne pas descendre sous 5'10/km.",Semaine allegee,3,16
-36,2027-07-05,Monday,EF,25 min,25' footing tres facile 5'30-5'50/km (remplace la natation tant que les piscines sont fermees),Volume facile (remplace la natation),2,4
+36,2027-07-05,Monday,EF,35 min,35' footing tres facile 5'30-5'50/km (remplace la natation tant que les piscines sont fermees),Volume facile (remplace la natation),2,6
 36,2027-07-06,Tuesday,EF,55 min,"55' EF 5'10-5'25/km (FC 120-135) + 5x15'' foulees a 3'35-3'45/km (~70 m, allure 3 km) r=45'' marche",Base,3,10
 36,2027-07-07,Wednesday,Repos,—,Repos complet,Recup,1,0
 36,2027-07-08,Thursday,Quali,50 min,"AVANT (10') : ponts fessiers unipodaux 2x10 par jambe, abductions elastique 2x15, mobilite des hanches. Footing progressif : 10' EF + 15' SV1 4'30-4'40 + 12' SV2 4'10-4'15 + 8' EF Jambes lourdes : enleve 1 repetition (ne rajoute jamais, n'accelere pas).",Seuils + gestion d'effort,6,9
 36,2027-07-09,Friday,Repos,—,Repos complet,Recup,1,0
 36,2027-07-10,Saturday,EF,30 min,30' EF 5'10-5'25/km (FC 120-135) + renfo charges 20' (veille de SL),Base,3,4
 36,2027-07-11,Sunday,SL,2h,"SL 2h en EF 5'10-5'25/km (FC 120-135), finir facile. Ne pas descendre sous 5'10/km. Nutrition : 60-90 g glucides/h (gels + boisson), a tester.",Sortie longue facile,3,22
-37,2027-07-12,Monday,EF,25 min,25' footing tres facile 5'30-5'50/km (remplace la natation tant que les piscines sont fermees),Volume facile (remplace la natation),2,4
+37,2027-07-12,Monday,EF,35 min,35' footing tres facile 5'30-5'50/km (remplace la natation tant que les piscines sont fermees),Volume facile (remplace la natation),2,6
 37,2027-07-13,Tuesday,EF,55 min,"55' EF 5'10-5'25/km (FC 120-135) + 5x15'' foulees a 3'35-3'45/km (~70 m, allure 3 km) r=45'' marche",Base,3,10
 37,2027-07-14,Wednesday,Repos,—,Repos complet,Recup,1,0
 37,2027-07-15,Thursday,Quali,1h15,"AVANT (10') : ponts fessiers unipodaux 2x10 par jambe, abductions elastique 2x15, mobilite des hanches. 15' EF + 3 x 15' SV1 4'30-4'40/km (r=3' jog) + 10' EF Jambes lourdes : enleve 1 repetition (ne rajoute jamais, n'accelere pas).",Seuil souple (SV1),7,11
@@ -263,7 +263,7 @@ Week,Date,Day,Type,Duration,Details,Targets,RPE,Distance_km
 38,2027-07-21,Wednesday,Repos,—,Repos complet,Recup,1,0
 38,2027-07-22,Thursday,EF,35 min,"35' EF 5'10-5'25/km (FC 120-135) + 5x15'' foulees a 3'35-3'45/km (~70 m, allure 3 km) r=45'' marche. La qualite saute cette semaine : le bloc du week-end est la seance.",Base (semaine de bloc),3,5
 38,2027-07-23,Friday,Repos,—,Repos complet,Recup,1,0
-38,2027-07-24,Saturday,SL,1h15,"SL 1h15 en EF 5'10-5'25/km (FC 120-135). WEEK-END ENCHAINE no 2 : depart tot, allure tres facile, nutrition 60 g glucides/h. Pas de renfo cette semaine.",Enchainement (bloc no 2),3,14
+38,2027-07-24,Saturday,SL,1h30,"SL 1h30 en EF 5'10-5'25/km (FC 120-135). WEEK-END ENCHAINE no 2 : depart tot, allure tres facile, nutrition 60 g glucides/h. Pas de renfo cette semaine.",Enchainement (bloc no 2),3,17
 38,2027-07-25,Sunday,SL,2h25,"SL 2h25 en EF 5'10-5'25/km (FC 120-135), finir facile. Ne pas descendre sous 5'10/km. Week-end enchaine no 2 : depart a 5h du matin avec frontale, comme le jour J Nutrition : 60-90 g glucides/h (gels + boisson), a tester.",Sortie longue facile,3,26
 39,2027-07-26,Monday,EF,25 min,25' footing tres facile 5'30-5'50/km (remplace la natation tant que les piscines sont fermees),Volume facile (remplace la natation),2,4
 39,2027-07-27,Tuesday,EF,45 min,"45' EF 5'10-5'25/km (FC 120-135) + 5x15'' foulees a 3'35-3'45/km (~70 m, allure 3 km) r=45'' marche",Semaine allegee,3,8
@@ -277,7 +277,7 @@ Week,Date,Day,Type,Duration,Details,Targets,RPE,Distance_km
 40,2027-08-04,Wednesday,Repos,—,Repos complet,Recup,1,0
 40,2027-08-05,Thursday,Quali,1h15,"AVANT (10') : ponts fessiers unipodaux 2x10 par jambe, abductions elastique 2x15, mobilite des hanches. Footing progressif : 10' EF + 25' SV1 4'30-4'40 + 20' SV2 4'10-4'15 + 10' EF Jambes lourdes : enleve 1 repetition (ne rajoute jamais, n'accelere pas).",Seuils + gestion d'effort,7,11
 40,2027-08-06,Friday,Repos,—,Repos complet,Recup,1,0
-40,2027-08-07,Saturday,EF,40 min,"40' EF 5'10-5'25/km (FC 120-135), allure tres facile (veille de SL).",Base,3,6
+40,2027-08-07,Saturday,EF,55 min,"55' EF 5'10-5'25/km (FC 120-135), allure tres facile (veille de SL).",Base,3,9
 40,2027-08-08,Sunday,SL,2h20,"SL 2h20 en EF 5'10-5'25/km (FC 120-135), finir facile. Ne pas descendre sous 5'10/km. Simulation de ravitaillements toutes les 45' Nutrition : 60-90 g glucides/h (gels + boisson), a tester.",Sortie longue facile,3,26
 41,2027-08-09,Monday,EF,25 min,25' footing tres facile 5'30-5'50/km (remplace la natation tant que les piscines sont fermees),Volume facile (remplace la natation),2,4
 41,2027-08-10,Tuesday,EF,35 min,"35' EF 5'10-5'25/km (FC 120-135) + 5x15'' foulees a 3'35-3'45/km (~70 m, allure 3 km) r=45'' marche",Base,3,6
